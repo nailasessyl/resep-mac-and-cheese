@@ -1,3 +1,7 @@
+Nama : Naila Sessyl Khaerunnisa
+NPM : 6162101143
+Tugas ini dibuat untuk memenuhi tugas Mata Kuliah Kapita Selekta Analitika Data.
+
 # Resep Mac and Cheese
 
 Instruksi membuat Mac and Cheese sederhana:
